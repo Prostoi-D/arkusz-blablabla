@@ -1,0 +1,108 @@
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Smoki</title>
+    <link rel="stylesheet" href="styl.css">
+    <script>
+        function pokazSekcje(numer) {
+            const bloki = [
+                document.getElementById("blok1"),
+                document.getElementById("blok2"),
+                document.getElementById("blok3")
+            ];
+
+            const sekcje = [
+                document.getElementById("sekcja1"),
+                document.getElementById("sekcja2"),
+                document.getElementById("sekcja3")
+            ];
+
+            for (let i = 0; i < bloki.length; i++) {
+                bloki[i].style.backgroundColor = "#FFAEA5";
+                sekcje[i].style.display = "none";
+            }
+
+            bloki[numer].style.backgroundColor = "MistyRose";
+            sekcje[numer].style.display = "block";
+        }
+    </script>
+    </head>
+
+<body>
+
+<header>
+    <h2>Poznaj smoki!</h2>
+</header>
+
+<nav>
+    <div id="blok1" onclick="pokazSekcje(0)">Baza</div>
+    <div id="blok2" onclick="pokazSekcje(1)">Opisy</div>
+    <div id="blok3" onclick="pokazSekcje(2)">Galeria</div>
+</nav>
+<main>
+    <section id="sekcja1">
+        <h3>Baza Smoków</h3>
+
+        <form method="post" action="smoki.html">
+            <select name="kraj">
+                <option>Polska</option>
+                <option>Norwegia</option>
+                <option>Chiny</option>
+                <option>Japonia</option>
+                <option>Islandia</option>
+            </select>
+
+            <button type="submit">Szukaj</button>
+        </form>
+
+        <table>
+            <tr>
+                <th>Nazwa</th>
+                <th>Długość</th>
+                <th>Szerokość</th>
+            </tr>
+            <tr>
+                <td>Smok Wawelski</td>
+                <td>15 m</td>
+                <td>4 m</td>
+            </tr>
+            <tr>
+                <td>Smok Północy</td>
+                <td>22 m</td>
+                <td>6 m</td>
+            </tr>
+        </table>
+    </section>
+     
+    <section id="sekcja2">
+        <h3>Opisy smoków</h3>
+
+        <dl>
+            <dt>Smok Wawelski</dt>
+            <dd>Legendarny smok zamieszkujący jaskinię pod Wawelem.</dd>
+
+            <dt>Smok Północy</dt>
+            <dd>Ogromny lodowy smok żyjący w mroźnych krainach.</dd>
+
+            <dt>Smok Cesarski</dt>
+            <dd>Mityczny smok symbolizujący władzę i mądrość.</dd>
+        </dl>
+    </section>
+
+  
+    <section id="sekcja3">
+        <h3>Galeria</h3>
+
+        <img src="smok1.jpg" alt="Smok czerwony">
+        <img src="smok2.jpg" alt="Smok wielki">
+        <img src="smok3.jpg" alt="Skrzydlaty łaciaty">
+    </section>
+</main>
+
+<footer>
+    <p>:D</p>
+</footer>
+
+</body>
+
+</html>
